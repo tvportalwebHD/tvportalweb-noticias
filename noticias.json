@@ -1,19 +1,77 @@
 {
   "atualizado": "2026-12-10",
   "noticias": [
-    { "t": "Natal 2026: Divinópolis tem horário estendido para o comércio a partir de segunda-feira (14/12)", "fonte": "G1 Centro-Oeste" },
-    { "t": "Divinópolis está sob alerta amarelo para tempestade com granizo e ventos de até 60 km/h", "fonte": "Inmet" },
-    { "t": "Colisão entre moto e carro deixa dois feridos na MG-050, em Divinópolis", "fonte": "Portal MPA" },
-    { "t": "Nascimentos e casamentos crescem em Divinópolis, diz IBGE; divórcios caem", "fonte": "Portal MPA" },
-    { "t": "Homens brigam no Centro de Divinópolis; empreendedor separa confusão na esquina das ruas Goiás e 21 de Abril", "fonte": "Portal MPA" },
-    { "t": "Lula e Alckmin serão diplomados hoje pelo TSE; ato oficializa reeleição", "fonte": "UOL" },
-    { "t": "Banco Central mantém Selic em 13,75% ao ano pela segunda vez", "fonte": "Tribuna do Paraná" },
-    { "t": "STF decide que povos indígenas têm direito à consulta prévia sobre medidas que os afetem", "fonte": "Folha de S.Paulo" },
-    { "t": "Senado adia votação da PEC do ajuste fiscal para a manhã desta quinta", "fonte": "Veja" },
-    { "t": "Relator decide tirar do ajuste fiscal o trecho que alterava a regra da escala 5×2", "fonte": "Metrópoles" },
-    { "t": "Dólar cai para R$ 5,68 após decisão do Fed e antes do Copom", "fonte": "Tribuna do Paraná" },
-    { "t": "Aline Rocha conquista bronze, primeira medalha inédita do Brasil na Copa do Mundo de parabiatlo", "fonte": "Agência Brasil" },
-    { "t": "BH tem mutirão com emissão de documentos e vacinação nesta quinta", "fonte": "G1 Minas" },
-    { "t": "São Paulo pode ter tempestade e rajadas de vento de 70 km/h nesta quinta", "fonte": "Folha de S.Paulo" }
+    {
+      "t": "TV Integração de Divinópolis ao vivo: assista aos telejornais",
+      "fonte": "G1 Centro-Oeste"
+    },
+    {
+      "t": "Natal 2026: Divinópolis tem horário estendido para o comércio a partir de segunda-feira",
+      "fonte": "G1 Centro-Oeste"
+    },
+    {
+      "t": "Nascimentos e casamentos crescem e divórcios caem em Divinópolis",
+      "fonte": "G1 Centro-Oeste"
+    },
+    {
+      "t": "Gerdau encerra a produção de aço em usina de Minas Gerais, desliga os altos-fornos e prefeitura estima cerca de mil pessoas afetadas",
+      "fonte": "O Antagonista"
+    },
+    {
+      "t": "Em balanço, Copasa leva tratamento de esgoto a 53% de Divinópolis e supera meta",
+      "fonte": "Portal MPA"
+    },
+    {
+      "t": "Dupla é presa com pistola e drogas na avenida Paraná, em Divinópolis",
+      "fonte": "Portal MPA"
+    },
+    {
+      "t": "Batalha de Rap Macapá terá duelos de rima e venda de comidas típicas no Mercado Central",
+      "fonte": "G1 Nacional"
+    },
+    {
+      "t": "“A América sou eu”: mostra de Gordon Parks destaca luta antirracista",
+      "fonte": "Agência Brasil"
+    },
+    {
+      "t": "Dudu, do Atlético, brinca com falta de sorte: ‘2026 está tenebroso’",
+      "fonte": "Uai Esportes"
+    },
+    {
+      "t": "Chuva de meteoros espetacular terá pico neste fim de semana: até 120 estrelas cadentes por hora",
+      "fonte": "Só Notícia Boa"
+    },
+    {
+      "t": "‘Maio Amarelo’ tem ações em escolas e ruas para prevenir acidentes no trânsito no AP",
+      "fonte": "G1 Nacional"
+    },
+    {
+      "t": "2026 pode ser o ano mais quente já registrado, diz serviço climático",
+      "fonte": "Agência Brasil"
+    },
+    {
+      "t": "Campeão pelo Atlético entra em lista de grandes aposentados de 2026 de site inglês",
+      "fonte": "Uai Esportes"
+    },
+    {
+      "t": "Cantora Paulinha vai para clínica de reabilitação e ganha dia de princesa; vídeo",
+      "fonte": "Só Notícia Boa"
+    },
+    {
+      "t": "Crianças autistas participam de sessão de terapia com cães do Bope em Macapá",
+      "fonte": "G1 Nacional"
+    },
+    {
+      "t": "Senado aprova regulação do streaming, que vai à sanção presidencial",
+      "fonte": "Agência Brasil"
+    },
+    {
+      "t": "Em qual canal vai passar Hapoel Be’er Sheva x Juventus pela Liga Europa hoje (10/12)?",
+      "fonte": "Uai Esportes"
+    },
+    {
+      "t": "Bebê girafa ameaçada de extinção nasce em zoo de Itatiba com 1,90 m de altura; vídeo",
+      "fonte": "Só Notícia Boa"
+    }
   ]
 }
