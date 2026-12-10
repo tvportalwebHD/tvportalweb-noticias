@@ -1,4 +1,4 @@
-name: Atualizar notícias
+ame: Update news
 
 on:
   schedule:
@@ -9,19 +9,18 @@ permissions:
   contents: write
 
 jobs:
-  atualizar:
+  to update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - name: Buscar manchetes
+      - name: Search headlines
         run: node scripts/atualizar-noticias.mjs
-      - name: Salvar se mudou
+      - name: Save if changed
         run: |
           git config user.name "tvportalweb-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add noticias.json
-          git diff --cached --quiet || (git commit -m "Notícias $(date -u '+%Y-%m-%d %H:%M') UTC" && git push)
-          
+          git add news.json
+          git diff --cached --quiet || (git commit -m "News $(date -u '+%Y-%m-%d %H:%M') UTC" && git push)
