@@ -2,27 +2,39 @@
   "atualizado": "2026-12-14",
   "noticias": [
     {
-      "t": "Prefeitura alerta para falso agente de saúde que tenta vender aparelho ortopédico em Divinópolis",
-      "fonte": "G1 Centro-Oeste"
-    },
-    {
-      "t": "VÍDEO: Homem é morto a tiros enquanto limpava carro em rua de Divinópolis",
-      "fonte": "G1 Centro-Oeste"
-    },
-    {
       "t": "TV Integração de Divinópolis ao vivo: assista aos telejornais",
       "fonte": "G1 Centro-Oeste"
+    },
+    {
+      "t": "Veja a previsão do tempo para Divinópolis nesta segunda (14/12)",
+      "fonte": "Portal MPA"
+    },
+    {
+      "t": "Divinópolis terá início de semana com calor de até 34°C e alerta de tempestades",
+      "fonte": "Sucesso FM"
+    },
+    {
+      "t": "Quem é Amanda Azevedo, esposa de Cleitinho e futura primeira-dama de Minas Gerais",
+      "fonte": "Caldeirão do Paulão"
+    },
+    {
+      "t": "Semana da Medula Óssea: jovem que doou ao irmão quando criança quer ajudar outros pacientes em MG",
+      "fonte": "G1"
+    },
+    {
+      "t": "Técnico ambiental da Copasa morre em prova de montanha em Brumadinho",
+      "fonte": "TV Sim Brasil"
     },
     {
       "t": "Batalha de Rap Macapá terá duelos de rima e venda de comidas típicas no Mercado Central",
       "fonte": "G1 Nacional"
     },
     {
-      "t": "Operação Verão no Rio: críticas de trabalhadores, elogios de turistas",
+      "t": "Violência política mundial aumenta em 2026 e afeta 1,4 bi de pessoas",
       "fonte": "Agência Brasil"
     },
     {
-      "t": "Xodó no Brasil, Markova revela principal memória fora do vôlei no Mundial",
+      "t": "Ex-Atlético, Pratto se despede de clube chileno e celebra ‘ano incrível’",
       "fonte": "Uai Esportes"
     },
     {
@@ -34,11 +46,11 @@
       "fonte": "G1 Nacional"
     },
     {
-      "t": "Título da Copinha coroa ano histórico da Ferroviária na base feminina",
+      "t": "Incêndio atinge prédios no centro de São Paulo, próximo à 25 de Março",
       "fonte": "Agência Brasil"
     },
     {
-      "t": "Criticada, jogadora do Osasco vai bem no Mundial de Vôlei: ‘Não ligo para o que dizem’",
+      "t": "Coordenadora da CBF celebra preços e frisa abertura de nova leva de ingressos para a Copa",
       "fonte": "Uai Esportes"
     },
     {
@@ -50,16 +62,24 @@
       "fonte": "G1 Nacional"
     },
     {
-      "t": "China habilita mais sete frigoríficos brasileiros para exportação",
+      "t": "Doutor Cria quer ser professor e ajudar mais pessoas “das quebradas”",
       "fonte": "Agência Brasil"
     },
     {
-      "t": "Cria da base ganhará 1ª chance no Atlético após três empréstimos e destaque na Série B",
+      "t": "Xodó no Brasil, Markova revela principal memória fora do vôlei no Mundial",
       "fonte": "Uai Esportes"
     },
     {
       "t": "Influenciador deixa lanches na porta de casa para entregadores no Natal e vídeo viraliza",
       "fonte": "Só Notícia Boa"
+    },
+    {
+      "t": "Programa oferece inseminação artificial gratuita para melhorar genética do rebanho em MG",
+      "fonte": "G1 Centro-Oeste"
+    },
+    {
+      "t": "Peça por peça: timelapse mostra montagem de presépio de mais de 75 anos em capela bicentenária de MG",
+      "fonte": "G1 Centro-Oeste"
     }
   ]
 }
