@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-14",
+  "atualizado": "2026-12-15",
   "noticias": [
     {
       "t": "TV Integração de Divinópolis ao vivo: assista aos telejornais",
@@ -14,15 +14,27 @@
       "fonte": "G1 Centro-Oeste"
     },
     {
+      "t": "Exclusiva - Todos os homens do governador de Minas: Rafael Antônio, a 'eminência parda' de Cleitinho, e a República de Divinópolis",
+      "fonte": "DiviNews"
+    },
+    {
+      "t": "Muro de batalhão da PM corre risco de desabar em Divinópolis",
+      "fonte": "G1"
+    },
+    {
+      "t": "Bombeiros buscam mulher que desapareceu no Rio Itapecerica, em Divinópolis",
+      "fonte": "Tecle Mídia"
+    },
+    {
       "t": "Batalha de Rap Macapá terá duelos de rima e venda de comidas típicas no Mercado Central",
       "fonte": "G1 Nacional"
     },
     {
-      "t": "Assassinatos de crianças superam média global na América Latina",
+      "t": "Raoni ensinou que alegria também é forma de resistência, diz professor",
       "fonte": "Agência Brasil"
     },
     {
-      "t": "CBF anuncia mudança na regra de transferências entre times da Série A",
+      "t": "Vôlei: Flamengo vence Praia e mantém 100% de aproveitamento na Superliga Feminina",
       "fonte": "Uai Esportes"
     },
     {
@@ -34,11 +46,11 @@
       "fonte": "G1 Nacional"
     },
     {
-      "t": "Estado pede desculpas pela chacina da Candelária e anuncia indenização",
+      "t": "Assassinatos de crianças superam média global na América Latina",
       "fonte": "Agência Brasil"
     },
     {
-      "t": "Cuello reage à renovação de contrato com o Atlético: ‘Me sentindo em casa’",
+      "t": "CBF anuncia mudança na regra de transferências entre times da Série A",
       "fonte": "Uai Esportes"
     },
     {
@@ -50,11 +62,11 @@
       "fonte": "G1 Nacional"
     },
     {
-      "t": "Imprensa internacional destaca legado de Raoni na defesa da Amazônia",
+      "t": "Estado pede desculpas pela chacina da Candelária e anuncia indenização",
       "fonte": "Agência Brasil"
     },
     {
-      "t": "Copa do Mundo Feminina atinge marca de 1 milhão de ingressos vendidos",
+      "t": "Cuello reage à renovação de contrato com o Atlético: ‘Me sentindo em casa’",
       "fonte": "Uai Esportes"
     },
     {
