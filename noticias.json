@@ -2,16 +2,16 @@
   "atualizado": "2026-12-16",
   "noticias": [
     {
+      "t": "Previsão do tempo hoje para Divinópolis (MG): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
+      "fonte": "G1 Centro-Oeste"
+    },
+    {
       "t": "TV Integração de Divinópolis ao vivo: assista aos telejornais",
       "fonte": "G1 Centro-Oeste"
     },
     {
-      "t": "Previsão do tempo hoje para Divinópolis (MG): Sol com algumas nuvens durante o dia; à noite o céu fica com muitas nuvens, mas não chove",
-      "fonte": "G1 Centro-Oeste"
-    },
-    {
-      "t": "Mulher desaparece após ser arrastada pela correnteza de rio em Divinópolis",
-      "fonte": "G1 Centro-Oeste"
+      "t": "Previsão do tempo hoje para Divinópolis de Goiás (GO): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
+      "fonte": "G1"
     },
     {
       "t": "Previsão do tempo hoje para Divinópolis do Tocantins (TO): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muita…",
@@ -26,6 +26,10 @@
       "fonte": "G1"
     },
     {
+      "t": "Previsão do tempo hoje para Vargem Bonita (MG): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+      "fonte": "G1 Centro-Oeste"
+    },
+    {
       "t": "Batalha de Rap Macapá terá duelos de rima e venda de comidas típicas no Mercado Central",
       "fonte": "G1 Nacional"
     },
@@ -34,7 +38,7 @@
       "fonte": "Agência Brasil"
     },
     {
-      "t": "Jogos Olímpicos: 18 modalidades disputam presença em Brisbane 2032",
+      "t": "Agenda dos jogos de hoje (16/12) do Mundial de Vôlei e das Superligas Feminina e Masculina",
       "fonte": "Uai Esportes"
     },
     {
@@ -50,7 +54,7 @@
       "fonte": "Agência Brasil"
     },
     {
-      "t": "Atlético x North: saiba data, horário e como garantir ingresso para jogo-treino na Arena MRV",
+      "t": "Jogos Olímpicos: 18 modalidades disputam presença em Brisbane 2032",
       "fonte": "Uai Esportes"
     },
     {
@@ -66,7 +70,7 @@
       "fonte": "Agência Brasil"
     },
     {
-      "t": "Vôlei: Cruzeiro confirma lesão, e Wallace está fora do Mundial de Clubes",
+      "t": "Atlético x North: saiba data, horário e como garantir ingresso para jogo-treino na Arena MRV",
       "fonte": "Uai Esportes"
     },
     {
