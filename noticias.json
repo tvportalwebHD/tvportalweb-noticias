@@ -2,6 +2,10 @@
   "atualizado": "2026-12-23",
   "noticias": [
     {
+      "t": "Previsão do tempo hoje para Divinópolis (MG): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
+      "fonte": "G1 Centro-Oeste"
+    },
+    {
       "t": "TV Integração de Divinópolis ao vivo: assista aos telejornais",
       "fonte": "G1 Centro-Oeste"
     },
@@ -10,15 +14,19 @@
       "fonte": "G1 Centro-Oeste"
     },
     {
-      "t": "Previsão do tempo hoje para Divinópolis (MG): Sol com diminuição de nuvens de manhã; tarde ensolarada e noite com muitas nuvens",
-      "fonte": "G1 Centro-Oeste"
+      "t": "Acidentes e crimes deixam mortos e feridos durante fim de semana em Divinópolis e região",
+      "fonte": "BH 24 Horas"
+    },
+    {
+      "t": "Criança e três adolescentes são baleados no bairro Lagoa dos Mandarins em Divinópolis",
+      "fonte": "Portal MPA"
     },
     {
       "t": "Batalha de Rap Macapá terá duelos de rima e venda de comidas típicas no Mercado Central",
       "fonte": "G1 Nacional"
     },
     {
-      "t": "Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais",
+      "t": "Brasil aceita embaixador dos EUA e países fecham acordo",
       "fonte": "Agência Brasil"
     },
     {
@@ -34,7 +42,7 @@
       "fonte": "G1 Nacional"
     },
     {
-      "t": "Anac amplia presença de fiscais em 19 aeroportos do país",
+      "t": "Zanin antecipa voto, e STF tem 2 a 1 para limitar decisões individuais",
       "fonte": "Agência Brasil"
     },
     {
@@ -50,7 +58,7 @@
       "fonte": "G1 Nacional"
     },
     {
-      "t": "Prefeitura do Rio prevê calor de 40ºC por ao menos três dias seguidos",
+      "t": "Anac amplia presença de fiscais em 19 aeroportos do país",
       "fonte": "Agência Brasil"
     },
     {
