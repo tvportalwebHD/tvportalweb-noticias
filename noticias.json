@@ -2,6 +2,10 @@
   "atualizado": "2026-12-24",
   "noticias": [
     {
+      "t": "Previsão do tempo hoje para Divinópolis (MG): Dia de sol com algumas nuvens e névoa ao amanhecer; noite com poucas nuvens",
+      "fonte": "G1 Centro-Oeste"
+    },
+    {
       "t": "TV Integração de Divinópolis ao vivo: assista aos telejornais",
       "fonte": "G1 Centro-Oeste"
     },
@@ -10,23 +14,15 @@
       "fonte": "G1 Centro-Oeste"
     },
     {
-      "t": "Natal e Ano Novo: veja o que abre e fecha em Divinópolis durante as festas de fim de ano",
-      "fonte": "G1 Centro-Oeste"
-    },
-    {
-      "t": "Atenção: supermercados em Divinópolis não abrem no Natal, dia 25",
-      "fonte": "Portal MPA"
-    },
-    {
-      "t": "De Divinópolis à Copinha: Arthur Nunes vai disputar a Copa SP",
-      "fonte": "Portal MPA"
+      "t": "Vídeo: Motorista fica ferido após carro capotar na MG-050, entre Divinópolis e Itaúna",
+      "fonte": "Tapiraímg TV"
     },
     {
       "t": "Batalha de Rap Macapá terá duelos de rima e venda de comidas típicas no Mercado Central",
       "fonte": "G1 Nacional"
     },
     {
-      "t": "Congresso suspende resolução que orienta abortos a vítimas de estupro",
+      "t": "Com bandeira tarifária verde, energia não terá custo extra em janeiro",
       "fonte": "Agência Brasil"
     },
     {
@@ -42,7 +38,7 @@
       "fonte": "G1 Nacional"
     },
     {
-      "t": "Câmara do DF aprova em 1º turno estatal para socorrer BRB",
+      "t": "Congresso suspende resolução que orienta abortos a vítimas de estupro",
       "fonte": "Agência Brasil"
     },
     {
@@ -58,7 +54,7 @@
       "fonte": "G1 Nacional"
     },
     {
-      "t": "Fachin: ameaças a membros do STF afrontam independência do Judiciário",
+      "t": "Câmara do DF aprova em 1º turno estatal para socorrer BRB",
       "fonte": "Agência Brasil"
     },
     {
