@@ -2,15 +2,15 @@
   "atualizado": "2026-12-31",
   "noticias": [
     {
+      "t": "Previsão do tempo hoje para Divinópolis (MG): Sol com algumas nuvens; não chove",
+      "fonte": "G1 Centro-Oeste"
+    },
+    {
       "t": "TV Integração de Divinópolis ao vivo: assista aos telejornais",
       "fonte": "G1 Centro-Oeste"
     },
     {
       "t": "Mega da Virada: quais números foram apostados por sortudos de Divinópolis que já ganharam prêmios?",
-      "fonte": "G1 Centro-Oeste"
-    },
-    {
-      "t": "Previsão do tempo hoje para Divinópolis (MG): Dia de sol com aumento de nuvens a partir da tarde; não chove",
       "fonte": "G1 Centro-Oeste"
     },
     {
@@ -20,6 +20,10 @@
     {
       "t": "Divinópolis Ao vivo",
       "fonte": "Clima ao vivo"
+    },
+    {
+      "t": "Comércio, supermercados e lojas do Shopping Pátio Divinópolis ficarão fechados no Ano-Novo",
+      "fonte": "BH 24 Horas"
     },
     {
       "t": "Batalha de Rap Macapá terá duelos de rima e venda de comidas típicas no Mercado Central",
