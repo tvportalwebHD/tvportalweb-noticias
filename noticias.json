@@ -2,31 +2,31 @@
   "atualizado": "2027-01-01",
   "noticias": [
     {
+      "t": "TV Integração de Divinópolis ao vivo: assista aos telejornais",
+      "fonte": "G1 Centro-Oeste"
+    },
+    {
       "t": "Previsão do tempo hoje para Divinópolis (MG): Sol com algumas nuvens; não chove",
       "fonte": "G1 Centro-Oeste"
     },
     {
-      "t": "TV Integração de Divinópolis ao vivo: assista aos telejornais",
-      "fonte": "G1 Centro-Oeste"
+      "t": "Divinópolis começa a instalar contêineres em pontos de descarte irregular",
+      "fonte": "BH 24 Horas"
+    },
+    {
+      "t": "A cinco dias da posse, Cleitinho agita show da virada em Divinópolis/MG",
+      "fonte": "Congresso em Foco"
     },
     {
       "t": "NOVEMBRO: Mais lida 2026: Mata do Noé entra em disputa após avanço de loteamento em Divinópolis",
       "fonte": "Portal Gerais"
     },
     {
-      "t": "Divinópolis começa a instalar contêineres em pontos de descarte irregular",
-      "fonte": "Portal MPA"
-    },
-    {
       "t": "Divinópolis define 27 datas com mudanças no expediente das repartições municipais em 2027",
       "fonte": "Portal MPA"
     },
     {
-      "t": "Câmara de Divinópolis autoriza PPP de 25 anos para videomonitoramento, iluminação e serviços urbanos",
-      "fonte": "Portal MPA"
-    },
-    {
-      "t": "VÍDEO: Cleitinho faz show de mais de 1h no Réveillon e anima público com pagode, axé e sertanejo em MG",
+      "t": "Homem é retirado de casa em chamas em MG; suspeita é de incêndio causado por fogos de artifício",
       "fonte": "G1 Centro-Oeste"
     },
     {
@@ -34,15 +34,15 @@
       "fonte": "G1 Nacional"
     },
     {
-      "t": "Salário-paternidade pode ser pedido a partir desta sexta; entenda",
+      "t": "TV Brasil exibe nesta sexta especial Pôr do Som, com Daniela Mercury",
       "fonte": "Agência Brasil"
     },
     {
-      "t": "Time da Série B anuncia Rodrigo Caetano, ex-diretor de futebol do Atlético",
+      "t": "Viúva de Diógenes posta homenagem de Ano-Novo a goleiro e filho",
       "fonte": "Uai Esportes"
     },
     {
-      "t": "Feliz Ano Novo 2027: 20 mensagens de esperança e amor para compartilhar",
+      "t": "Réveillon 2027: veja o ranking das 6 cidades que receberam mais público na virada",
       "fonte": "Só Notícia Boa"
     },
     {
@@ -50,15 +50,15 @@
       "fonte": "G1 Nacional"
     },
     {
-      "t": "Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira",
+      "t": "Salário-paternidade pode ser pedido a partir desta sexta; entenda",
       "fonte": "Agência Brasil"
     },
     {
-      "t": "Neymar posta retrospectiva de 2026 com charutos, família e jogador do Cruzeiro",
+      "t": "Jornalista defende Pedrinho por contratação feita pelo Cruzeiro: ‘Dinheiro é dele’",
       "fonte": "Uai Esportes"
     },
     {
-      "t": "Show de Roger Waters será transmitido pela TV Brasil; cantor já chegou ao país",
+      "t": "Feliz Ano Novo 2027: 20 mensagens de esperança e amor para compartilhar",
       "fonte": "Só Notícia Boa"
     },
     {
@@ -66,12 +66,16 @@
       "fonte": "G1 Nacional"
     },
     {
-      "t": "Brasileiros 60+ fazem planos para 2027 e muitos outros anos",
+      "t": "Pacote fiscal: veja mudanças que começam a valer nesta sexta-feira",
       "fonte": "Agência Brasil"
     },
     {
-      "t": "De festa com funk a reuniões familiares: o Ano-Novo dos jogadores do Atlético",
+      "t": "Time da Série B anuncia Rodrigo Caetano, ex-diretor de futebol do Atlético",
       "fonte": "Uai Esportes"
+    },
+    {
+      "t": "Show de Roger Waters será transmitido pela TV Brasil; cantor já chegou ao país",
+      "fonte": "Só Notícia Boa"
     }
   ]
 }
