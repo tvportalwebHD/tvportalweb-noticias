@@ -2,12 +2,20 @@
   "atualizado": "2027-01-02",
   "noticias": [
     {
-      "t": "Previsão do tempo hoje para Divinópolis (MG): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+      "t": "Previsão do tempo hoje para Divinópolis (MG): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva",
       "fonte": "G1 Centro-Oeste"
     },
     {
       "t": "TV Integração de Divinópolis ao vivo: assista aos telejornais",
       "fonte": "G1 Centro-Oeste"
+    },
+    {
+      "t": "Motorista joga carro contra viatura e foge após perseguição em Divinópolis",
+      "fonte": "Sucesso FM"
+    },
+    {
+      "t": "Primeiros dias de janeiro terão calor e possibilidade de tempestades em Divinópolis",
+      "fonte": "Sucesso FM"
     },
     {
       "t": "Divinópolis: da efervescência de 2013 à vitória em quatro esferas nas eleições de 2026",
@@ -16,14 +24,6 @@
     {
       "t": "Cleitinho Azevedo celebra conterrâneos no poder",
       "fonte": "O Tempo"
-    },
-    {
-      "t": "Divinópolis abre seleção de blocos para pré-carnaval 2027",
-      "fonte": "Imprensa 24h"
-    },
-    {
-      "t": "HB20 roubado é localizado pela PM após motorista fugir e abandonar carro em ribanceira em Divinópolis",
-      "fonte": "BH 24 Horas"
     },
     {
       "t": "Previsão do tempo hoje para Vargem Bonita (MG): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
@@ -38,7 +38,7 @@
       "fonte": "Agência Brasil"
     },
     {
-      "t": "Em qual canal vai passar Rayo Vallecano x Atlético de Madrid por LaLiga hoje (2/1)?",
+      "t": "Esposa de jogador de seleção é assassinada a tiros aos 24 anos",
       "fonte": "Uai Esportes"
     },
     {
@@ -54,7 +54,7 @@
       "fonte": "Agência Brasil"
     },
     {
-      "t": "Em sintonia com a diretoria? Artur Jorge revela o que deseja do Cruzeiro no mercado: ‘Desafiei o presidente’",
+      "t": "Em qual canal vai passar Liverpool x Coventry City pela Premier League hoje (2/1)?",
       "fonte": "Uai Esportes"
     },
     {
@@ -70,7 +70,7 @@
       "fonte": "Agência Brasil"
     },
     {
-      "t": "Copinha: joia do Atlético tem nome em homenagem a ídolo do ABC e multa superior a meio bilhão",
+      "t": "Por que torcedores de Atlético e Cruzeiro devem assistir a North x URT neste domingo?",
       "fonte": "Uai Esportes"
     },
     {
