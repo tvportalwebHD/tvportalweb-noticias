@@ -1,5 +1,5 @@
 {
-  "atualizado": "2027-01-01",
+  "atualizado": "2027-01-02",
   "noticias": [
     {
       "t": "TV Integração de Divinópolis ao vivo: assista aos telejornais",
@@ -7,6 +7,26 @@
     },
     {
       "t": "Previsão do tempo hoje para Divinópolis (MG): Sol com algumas nuvens; não chove",
+      "fonte": "G1 Centro-Oeste"
+    },
+    {
+      "t": "HB20 roubado é localizado pela PM após motorista fugir e abandonar carro em ribanceira em Divinópolis",
+      "fonte": "BH 24 Horas"
+    },
+    {
+      "t": "PM recupera HB20 roubado após perseguição e fuga por área de mata em Divinópolis",
+      "fonte": "BH 24 Horas"
+    },
+    {
+      "t": "Motociclista de 35 anos sofre ferimentos graves em acidente na MG-050, em Carmo do Cajuru",
+      "fonte": "Portal MPA"
+    },
+    {
+      "t": "Família pede responsabilização de motorista sem CNH que deixou motociclista morta em Divinópolis",
+      "fonte": "BH 24 Horas"
+    },
+    {
+      "t": "Você viu? Quem é a viúva do goleiro do Santos e a repercussão da tragédia em Búzios",
       "fonte": "G1 Centro-Oeste"
     },
     {
@@ -24,10 +44,6 @@
     {
       "t": "Quem ganhou a Mega da Virada: aposta de R$ 6 em Maceió leva R$ 129 milhões; veja quanto rende",
       "fonte": "Só Notícia Boa"
-    },
-    {
-      "t": "Mega da Virada: quatro apostas do interior de MG acertam quina e somam mais de R$ 122 mil em premiações",
-      "fonte": "G1 Centro-Oeste"
     },
     {
       "t": "‘Maio Amarelo’ tem ações em escolas e ruas para prevenir acidentes no trânsito no AP",
